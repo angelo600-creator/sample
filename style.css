@@ -1,7 +1,7 @@
 body {
     font-family: arial;
     margin: 0;
-    background-color: #f4f4f4;
+    background-color: lightblue;
 }
 
 header {
@@ -28,7 +28,9 @@ nav ul li {
 
 nav ul li a {
     color: brown;
-    text-decoration: none;
+
+    text-decoration: none;developera2@ccfl9-pc1:~/angelo/csdGIT$ git add filename
+
 }
 
 .content {
@@ -43,6 +45,7 @@ nav ul li a {
     padding: 30px;
 }
 
+
 .box {
     background: white;
     padding: 20px;
@@ -55,4 +58,9 @@ footer {
     background: #333;
     color: white;
     padding: 10px;
+}
+
+h6 {
+      text-align: center;
+      
 }
